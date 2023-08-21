@@ -1,1 +1,6 @@
-Oi
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void) {
+    printf("Hello, World. \nIt's me! \nYour favourite programming language.\n");
+}
