@@ -4,3 +4,4 @@
 [LAB_02 - Exercícios em C](https://github.com/Faith1813/Computacao-Paralela/wiki/Lab_02) <br />
 [LAB_03 - Fatorial Serial e Multiprocessado](https://github.com/Faith1813/Computacao-Paralela/wiki/Lab_03) <br />
 [LAB_04 - Memória Compartilhada](https://github.com/Faith1813/Computacao-Paralela/wiki/Lab_04) <br />
+[LAB_05 - Multiplicação de Matriz-Vetor](https://github.com/Faith1813/Computacao-Paralela/wiki/Lab_05) <br />
