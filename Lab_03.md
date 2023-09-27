@@ -1,6 +1,2 @@
-![fatorial_printscreen](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/3c6484bd-2dc1-499d-a16b-baa9e098f337)
-![fatorial_multiprocess_printscreen](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/6dbcc080-0086-4d29-92c5-417bf66babad)
-![fatorial_multiprocess_printscreen_2](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/9bac6e59-1359-47d6-be40-8f242885a2f9)
-![fatorial_multiprocess_printscreen_compiled](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/8252747d-a407-4330-9762-3cfe9246bad7)
-![fatorial_multiprocess_printscreen_compared_time](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/5d74f3d1-0270-46e3-aadc-42264c702457)
-![history](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/a34bb79b-428b-4061-afb6-a715a0c10c7a)
+![compilation3](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/ede7a2bb-44e4-44b1-b38d-9def4730d94d)
+![history2](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/3840df2c-e33c-47c5-886d-cd297ff55b79)
