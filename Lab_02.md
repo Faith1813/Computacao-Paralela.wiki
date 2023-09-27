@@ -1,3 +1,4 @@
-![Exercicios_Parte1](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/fe1931b1-a542-4638-8940-0987b6f58dfa)
-![Exercicios_Parte2](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/ac380b14-6659-48dc-82b3-9d89ec72e099)
-![Exercicios_Parte3](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/32ac5014-891f-43bb-9346-736de6e44188)
+
+![compilation1](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/ea719a0c-a156-46dc-beb5-ff4c0936ff66)
+![compilation2](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/83112bee-5b93-4f10-8558-2e4487cd61c2)
+![history](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/0aad2c38-cf18-4309-bc2e-39a72ac3b603)
