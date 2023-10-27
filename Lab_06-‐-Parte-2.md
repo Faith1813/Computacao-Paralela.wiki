@@ -1,0 +1,5 @@
+![compilation](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/23550fc1-bf24-4272-8d05-9a91e2ca88ab)
+![compilation_2](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/5944a8c5-a5c7-4fb0-aba5-008e35113783)
+![history](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/097de913-9f36-471a-bd36-4cc1b1d6870d)
+![sum_table](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/6c1ed780-296b-41f9-b0fa-ed44a184a93e)
+![mult_table](https://github.com/Faith1813/Computacao-Paralela/assets/94571421/4ac8fc1b-f069-42e9-a924-fa44caba5a0a)
