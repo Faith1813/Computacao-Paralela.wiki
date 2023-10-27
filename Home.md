@@ -5,4 +5,4 @@
 [LAB_03 - Fatorial Serial e Multiprocessado](https://github.com/Faith1813/Computacao-Paralela/wiki/Lab_03) <br />
 [LAB_04 - Memória Compartilhada](https://github.com/Faith1813/Computacao-Paralela/wiki/Lab_04) <br />
 [LAB_05 - Multiplicação de Matriz-Vetor](https://github.com/Faith1813/Computacao-Paralela/wiki/Lab_05) <br />
-[LAB_05, Parte 2 - Soma de Trapézios e Multiplicação de Matrizes](https://github.com/Faith1813/Computacao-Paralela/wiki/Lab_06-%E2%80%90-Parte-2) <br/ >
+[LAB_05, Parte 2 - Soma de Trapézios e Multiplicação de Matrizes](https://github.com/Faith1813/Computacao-Paralela/wiki/Lab_06-%E2%80%90-Parte-2) <br />
